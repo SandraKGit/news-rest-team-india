@@ -65,7 +65,7 @@ Content-Type: application/json
 Accept: application/json
 
 {
-  "title": "Αναθεωρημένος τίτλος από το REST API"
+  "title": "Διατήρηση δεδομένων μετά από επανεκκίνηση" 
 }
 
 ### 13. Έλεγχος του αποθηκευμένου τίτλου — 200
